@@ -1,0 +1,15 @@
+{
+  "name": "Weld Stance",
+  "short_name": "Weld Stance",
+  "description": "Find where to stand so the weave lines up with a neutral wrist.",
+  "start_url": "/weld-stance/",
+  "scope": "/weld-stance/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12110f",
+  "theme_color": "#12110f",
+  "icons": [
+    { "src": "/weld-stance/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/weld-stance/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
